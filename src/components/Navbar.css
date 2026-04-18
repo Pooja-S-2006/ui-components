@@ -1,0 +1,40 @@
+.navbar {
+  @apply bg-white shadow-lg sticky top-0 z-50;
+}
+
+.navbar-container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  @apply flex justify-between items-center h-16;
+}
+
+.navbar-brand {
+  @apply cursor-pointer;
+}
+
+.navbar-brand h1 {
+  @apply text-2xl font-bold text-blue-600;
+}
+
+.navbar-menu {
+  @apply flex items-center space-x-4;
+}
+
+.nav-link {
+  @apply px-4 py-2 rounded-lg text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors duration-200 font-medium;
+}
+
+.cart-button {
+  @apply relative flex items-center;
+}
+
+.cart-count {
+  @apply absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs font-bold;
+}
+
+.login-button {
+  @apply bg-blue-600 text-white hover:bg-blue-700;
+}
+
+.logout-button {
+  @apply bg-gray-600 text-white hover:bg-gray-700;
+}
